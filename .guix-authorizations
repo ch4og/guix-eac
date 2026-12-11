@@ -1,0 +1,8 @@
+;; -*- mode: scheme -*-
+;; SPDX-FileCopyrightText: 2026 Nikita Mitasov <me@ch4og.com>
+;; SPDX-License-Identifier: MIT
+
+(authorizations
+ (version 0)
+ (("7C9E 7EBA 828C 58DF DACE  5BED 4DCC 7AB7 FC75 319B"
+   (name "Nikita Mitasov"))))
